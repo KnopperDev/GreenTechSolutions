@@ -46,3 +46,4 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+/app/public/wp-content/upgrade/wordpress-6.8.3-no-content
